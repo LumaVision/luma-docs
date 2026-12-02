@@ -6,8 +6,11 @@ The simplest and most reliable method of wiring P1 is by utilizing the Vivid Hos
 ![Radio PoE Diagram](img/Radio%20PoE%20Diagram.png){width="600"}
 
 
-### Radio
+### V1/V1.5 Radio
 Simply connect the radio to P1 with an ethernet cable and switch on the [PoE dipswitch](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio#power-over-ethernet-poe-for-downstream-devices) for the port its plugged into.
+
+### V2 Radio
+The V2 radio does not support passive PoE output, so it cannot be used to power Luma P1.
 
 ### LumaSwitch
 Connect an ethernet cable between P1 and one of the PoE ports on LumaSwitch. Use a 5A fuse to enable PoE on the chosen slot.
