@@ -5,3 +5,4 @@
 
 ## Ethernet Switches
 * [LumaSwitch](lumaswitch/index.md)
+* [LumaSwitch 2](lumaswitch2/index.md)

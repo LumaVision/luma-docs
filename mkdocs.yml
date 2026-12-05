@@ -2,6 +2,10 @@ site_name: Luma Docs
 site_url: https://docs.luma.vision
 nav:
   - Home: index.md
+  - LumaSwitch 2:
+     - lumaswitch2/index.md
+     - Mounting: lumaswitch2/mounting.md
+     - Wiring: lumaswitch2/wiring.md
   - P1:
       - p1/index.md
       - Getting Started: p1/getting_started.md
