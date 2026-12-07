@@ -29,4 +29,7 @@ If you do not wish to use PoE from the radio or would like to connect P1 to an e
 ## Weidmuller Connector
 If not using PoE, or you would like to have redundant power, P1 can also be powered through the Weidmuller connector next to the ethernet port. Use a 5A or 10A fuse in the slot powering the device.
 
-![Radio PoE Diagram](img/Weidmuller%20Diagram.png){width="600"}
+!!! warning
+    DO NOT power P2 with a VRM, it cannot reliably provide enough power. P2 is designed to be used with unregulated battery voltage input.
+
+![12V Power Diagram](img/Weidmuller%20Diagram.png){width="600"}
