@@ -10,6 +10,9 @@ The simplest and most reliable method of wiring P2 is by utilizing the Vivid Hos
 
 Simply connect an ethernet cable between P2 and one of the PoE ports on LumaSwitch 2 or the Robot Radio V2.
 
+!!! warning
+    When using active PoE, you must use COTS ethernet cables. Custom ethernet cables are not permitted according to the FRC game manual, and risk causing damage if improperly crimped.
+
 ## Weidmuller Connector
 If not using PoE, or you would like to have redundant power, P2 can also be powered through the Weidmuller connector next to the ethernet port. Use a 5A or 10A fuse in the slot powering the device.
 

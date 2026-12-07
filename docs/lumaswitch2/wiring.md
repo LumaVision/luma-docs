@@ -15,5 +15,8 @@ The other 4 ports can also be safely used with non-PoE devices, PoE is only acti
 ## Powering Active PoE Devices
 LumaSwitch 2 can power up to 4 active PoE devices simultaneously, such as Luma P2 or the PowerTap. When connected to a compatible device, it will be detected and PoE will be enabled automatically. The red "PoE" indicator LED will illuminate if PoE is actice. The light will blink if an error has occurred on that port.
 
+!!! warning
+    When using active PoE, you must use COTS ethernet cables. Custom ethernet cables are not permitted according to the FRC game manual, and risk causing damage if improperly crimped.
+
 !!! note
     Each port can supply up to 30W of power, with a total of 90W shared across all ports. This is plenty to support 4 Luma P2s, but be aware that LumaSwitch 2 cannot power 4 30W devices at once.

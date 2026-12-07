@@ -11,9 +11,12 @@ nav:
       - Upgrade Kits: p2/upgrade_kits.md
       - Spare Parts: p2/parts.md
   - LumaSwitch 2:
-     - lumaswitch2/index.md
-     - Mounting: lumaswitch2/mounting.md
-     - Wiring: lumaswitch2/wiring.md
+      - lumaswitch2/index.md
+      - Mounting: lumaswitch2/mounting.md
+      - Wiring: lumaswitch2/wiring.md
+  - PowerTap:
+      - powertap/index.md
+      - Wiring: powertap/wiring.md
   - P1:
       - p1/index.md
       - Getting Started: p1/getting_started.md
@@ -22,9 +25,9 @@ nav:
       - Flashing: p1/flashing.md
       - Spare Parts: p1/parts.md
   - LumaSwitch:
-     - lumaswitch/index.md
-     - Mounting: lumaswitch/mounting.md
-     - Wiring: lumaswitch/wiring.md
+      - lumaswitch/index.md
+      - Mounting: lumaswitch/mounting.md
+      - Wiring: lumaswitch/wiring.md
 markdown_extensions:
   - attr_list
   - admonition
