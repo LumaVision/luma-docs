@@ -10,9 +10,9 @@
 * Powered by Raspberry Pi CM5
 * Actively cooled to eliminate thermal throttling and maintain max performance
 * Integrated, pre-focused OV9281 global shutter camera
-* Up to 1280x800 at 120fps capture
-* 80 degree horizontal FOV
-* 56 degree vertical FOV
+    * Up to 1280x800 at 120fps capture
+    * 80 degree horizontal FOV
+    * 56 degree vertical FOV
 * USB 3 port for additional external cameras/USB devices
 * 3D printed PA-CF enclosure
 * 0.22 lbs (99g)
